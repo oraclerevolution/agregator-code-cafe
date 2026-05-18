@@ -1,0 +1,71 @@
+# -------------------------------------------------------------------------
+# DEPENDENCIES (Dépendances)
+# -------------------------------------------------------------------------
+node_modules/
+jspm_packages/
+web_modules/
+
+# -------------------------------------------------------------------------
+# ENVIRONMENT VARIABLES (Variables d'environnement - SÉCURITÉ CRITIQUE !)
+# -------------------------------------------------------------------------
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+*.env.*
+
+# -------------------------------------------------------------------------
+# LOGS AND DIAGNOSTICS (Logs et Diagnostics)
+# -------------------------------------------------------------------------
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# -------------------------------------------------------------------------
+# SYSTEM FILES (Fichiers Système)
+# -------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# -------------------------------------------------------------------------
+# IDE / EDITORS (Configurations d'éditeurs et IDE)
+# -------------------------------------------------------------------------
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*~
+
+# -------------------------------------------------------------------------
+# BUILD AND CACHE (Build et Caches)
+# -------------------------------------------------------------------------
+.npm
+.eslintcache
+.stylelintcache
+dist/
+build/
+out/
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+
+# -------------------------------------------------------------------------
+# TESTING AND COVERAGE (Tests et Couverture)
+# -------------------------------------------------------------------------
+coverage/
+.nyc_output/
